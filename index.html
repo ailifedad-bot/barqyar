@@ -205,7 +205,7 @@ input,textarea,select{width:100%;padding:11px 14px;border:1px solid var(--bd);bo
 <body>
 <header>
 <div class="top"><h1>⚡ برق‌<span>یار</span></h1><div><button class="link" id="inst" style="display:none" onclick="installApp()">📲 نصب</button><button class="link" onclick="openTrack()">پیگیری سفارش</button><button class="link" onclick="openContact()">تماس</button></div></div>
-<a class="phone" href="tel:09366428816">📞 ۰۹۳۶۶۴۲۸۸۱۶</a>
+<div class="phone">📞 ۰۹۳۶۶۴۲۸۸۱۶</div>
 <input id="q" placeholder="جستجوی کالا (مثلاً سیم، کلید، لامپ…)" oninput="draw()">
 </header>
 <section class="welcome-wrap" id="barqyarWelcome" aria-label="معرفی برق‌یار">
@@ -227,7 +227,7 @@ input,textarea,select{width:100%;padding:11px 14px;border:1px solid var(--bd);bo
 </section>
 <div class="chips" id="chips"></div>
 <div class="grid" id="grid"><p class="mu" style="grid-column:1/-1;text-align:center">در حال بارگذاری…</p></div><section class="feedback-panel"><h2>نظرات و امتیاز کاربران</h2><p>تجربه شما برای بهترشدن برق‌یار مهم است. اگر با خطا یا دشواری روبه‌رو شدید، لطفاً گزارش کنید یا به برنامه امتیاز بدهید.</p><button class="btn gh" type="button" onclick="openFeedback()">ثبت نظر، گزارش مشکل یا امتیاز</button></section>
-<footer class="mu" style="text-align:center;padding:24px 14px"><a href="privacy.html" style="color:var(--ac2)">حریم خصوصی</a> · <a href="#" onclick="openTerms();return false" style="color:var(--ac2)">شرایط استفاده</a> · <a href="tel:09366428816" style="color:var(--ac2)">۰۹۳۶۶۴۲۸۸۱۶</a></footer>
+<footer class="mu" style="text-align:center;padding:24px 14px"><a href="privacy.html" style="color:var(--ac2)">حریم خصوصی</a> · <a href="#" onclick="openTerms();return false" style="color:var(--ac2)">شرایط استفاده</a> · <span style="color:var(--ac2)">۰۹۳۶۶۴۲۸۸۱۶</span></footer>
 <div class="bar h" id="bar" onclick="openCart()"><span id="bn"></span><b id="bt"></b></div>
 <div class="sheet" id="sh" onclick="if(event.target===this)closeSh()"><div class="in" id="in"></div></div>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2"></script>
